@@ -1,0 +1,14 @@
+{
+  "name": "team-collaboration-platform",
+  "version": "1.0.0",
+  "description": "Real-time team collaboration platform",
+  "main": "index.js",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
